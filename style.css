@@ -1,0 +1,30 @@
+/* botón flotante en el editor */
+.wp-seo-autofill-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: #f39c12;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 999999;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+.wp-seo-autofill-btn:hover { opacity: 0.95; }
+.wp-seo-autofill-note {
+  position: fixed;
+  right: 18px;
+  bottom: 64px;
+  z-index: 999999;
+  background: #fff;
+  color: #333;
+  padding: 8px 10px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  font-size: 13px;
+  display: none;
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "WP SEO Autofill",
+  "version": "1.0",
+  "description": "Autocompleta Frase clave, Título SEO, Slug y Meta description desde Título y Contenido.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "icons": {
+    "48": "icons/icon48.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*/wp-admin/post.php*","*://*/wp-admin/post-new.php*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
